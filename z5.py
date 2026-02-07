@@ -1,6 +1,7 @@
+licznik = 5
 
-imie = input("Jak masz na imię? ")
-print(f"Witaj, {imie}!")
+while licznik > 0:
+    print(licznik)
+    licznik -= 1
 
-kolor = input("Jaki jest Twój ulubiony kolor? ")
-print("To świetny wybór!")
+print("Start!")
